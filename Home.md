@@ -1,3 +1,3 @@
 Welcome to the wiki-test wiki!
 
-Brent is the best ever!
+[who is the best ever?](we)
